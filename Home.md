@@ -1,0 +1,10 @@
+Welcome to the Vulkan_sample wiki!
+
+## Vulkan 1.x
+| GPU | OS | vk (driver) | mad()[GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+|---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
+| NVIDIA GeForce RTX 2060 Super        | Win 10 | 1.2.142 (456.71) | () |  | 17.95 | () |  |
+| NVIDIA GeForce GTX 1060 6GB          | Win 10 | 1.2 () | () |  |  | () |  |
+| NVIDIA GeForce GT 1030               | Win 10 | 1.2 () | () |  |  | () |  |
+| AMD Radeon RX 550 640SP              | Win 10 | 1.2 () | () |  |  | () |  |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2 () | () |  |  | () |  |
