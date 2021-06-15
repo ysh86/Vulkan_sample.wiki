@@ -6,7 +6,7 @@ Welcome to the Vulkan_sample wiki!
 | NVIDIA GeForce RTX 2060 Super        | Win 10 | 1.2.142 (456.71)    | () | 367.9 | 17.99 | () | 82 |
 | NVIDIA GeForce GTX 1060 6GB          | Win 10 | 1.2 () | () |  |  | () |  |
 | NVIDIA GeForce GT 1030               | Win 10 | 1.2 () | () |  |  | () |  |
-| AMD Radeon RX 550 640SP              | Win 10 | 1.2.133 (2.0.137)   | () | 48.88 | 7.768 | () | 51 |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2.154 (0.402.743) | () | 19.29 | 17.96 | () | 75 |
+| AMD Radeon RX 550 640SP              | Win 10 | 1.2.133 (2.0.137)   | () | 53.90 | 7.782 | () | 56 |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2.154 (0.402.743) | () | 19.82 | 18.36 | () | 77 |
 | QUALCOMM Adreno 530                  | Android 10 | 1.x () | () |  |  | () |  |
 | Arm Mali-G31 MP2                     | Android TV | 1.x () | () |  |  | () |  |
