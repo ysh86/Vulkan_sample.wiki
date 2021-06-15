@@ -8,3 +8,5 @@ Welcome to the Vulkan_sample wiki!
 | NVIDIA GeForce GT 1030               | Win 10 | 1.2 () | () |  |  | () |  |
 | AMD Radeon RX 550 640SP              | Win 10 | 1.2 () | () |  |  | () |  |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2 () | () |  |  | () |  |
+| QUALCOMM Adreno 530                  | Android 10 | 1.x () | () |  |  | () |  |
+| Arm Mali-G31 MP2                     | Android TV | 1.x () | () |  |  | () |  |
