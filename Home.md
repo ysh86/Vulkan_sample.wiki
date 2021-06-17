@@ -9,4 +9,4 @@ Welcome to the Vulkan_sample wiki!
 | AMD Radeon RX 550 640SP              | Win 10 | 1.2.133 (2.0.137)   | 1498(11.5) | **62.20** | 7.819 | 106(98) | **65** |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2.154 (0.402.743) | 381(45.1) | 21.30 | 19.06 | 94 | 83 |
 | QUALCOMM Adreno 530                  | Android 10 | 1.x () | () |  |  |  |  |
-| Arm Mali-G31 MP2                     | Android TV 10 | 1.1.117 (21.0.0) | 4.60(3736) | 4.090 | - |  |  |
+| Arm Mali-G31 MP2                     | Android TV 10 | 1.1.117 (21.0.0) | 4.60(3736) | 4.130 | - |  |  |
