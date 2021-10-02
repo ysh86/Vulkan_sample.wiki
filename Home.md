@@ -9,7 +9,7 @@ Welcome to the Vulkan_sample wiki!
 | NVIDIA GeForce GT 1030               | Win 10 | 1.2.142 (456.71) | 1229(14.0) | 38.33 | 4.176 | 126(105) | 80 |
 | AMD Radeon RX 550 640SP              | Win 11 | 1.2.170 (2.0.179)   | 1498(11.5) | **61.25** | 7.824 | 106(98) | **6x** |
 | AMD Radeon RX 550 640SP              | Win 10 | 1.2.133 (2.0.137)   | 1498(11.5) | **62.20** | 7.819 | 106(98) | **65** |
-| Intel UHD Graphics 610 (Comet Lake Gen9) | Win 11 | 1.2.187 (0.402.1730)| 200(86.0) | 23.13 | 20.36 | 99 | - |
+| Intel UHD Graphics 610 (Comet Lake Gen9) | Win 11 | 1.2.187 (0.402.1730)| 200(86.0) | **23.13** | 20.36 | 99 | **45** |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 11 | 1.2.170 (0.402.1274)| 381(45.1) | 20.83 | 18.69 | - | - |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2.154 (0.402.743) | 381(45.1) | 21.30 | 19.06 | 94 | 83 |
 | QUALCOMM Adreno 530                  | Android 10 | 1.1.87 (512.384.0) | 124(138.9) | 5.387 | 5.131 |  |  |
