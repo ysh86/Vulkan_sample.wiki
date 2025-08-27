@@ -14,7 +14,7 @@ Welcome to the Vulkan_sample wiki!
 | AMD Radeon RX 550 640SP              | Win 11 | 1.2.188 (2.0.198)   | 1498(11.5) | **65.54** | 7.838 | 106(98) | **68** |
 | AMD Radeon RX 550 640SP              | Win 10 | 1.2.133 (2.0.137)   | 1498(11.5) | **62.20** | 7.819 | 106(98) | **65** |
 
-| iGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% (boost) | VRAM% |
+| iGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 1.3.275 (0.405.1238)| 495(555/16) | 38.08 | 37.32 | 99 | 74 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 1.2.184 (0.402.1613)| 268(64.0) | 39.76 | 37.50 | **54** | 78 |
