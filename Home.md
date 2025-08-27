@@ -2,7 +2,7 @@ Welcome to the Vulkan_sample wiki!
 
 ## Benchmark
 * GFLOPS: fma vec4x64x16=4096[times] x 2[mull,add] x W:1024 x H:1024x2 -> 17.18[GFLOP/dispatch]
-
+* VRAM: uint32 x W:1024 x H:1024x2 = 8[MiB] -> 8 x 3[src0,src1,dst] -> 24[MiB/dispatch]
 
 ## Vulkan 1.x
 | dGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
@@ -16,7 +16,7 @@ Welcome to the Vulkan_sample wiki!
 
 | iGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | pinned [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
-| Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 1.3.275 (0.405.1238)| 495(555/16) | 40.77 | 39.74 | 99 | 80 |
+| Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 1.3.275 (0.405.1238)| 495(555/16) | 38.08 | 37.32 | 99 | 74 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 1.2.184 (0.402.1613)| 268(64.0) | 39.76 | 37.50 | **54** | 78 |
 | Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 1.2.187 (0.402.1730)| 200(86.0) | **23.47** | 22.86 | 99 | **46** |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 11 24H2 | 1.3.215 (0.404.2115)| 420(655/16) | 17.70 | 16.22 | 95 | **69** |
