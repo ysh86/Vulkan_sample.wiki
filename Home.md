@@ -7,7 +7,7 @@ Welcome to the Vulkan_sample wiki!
 ## Vulkan 1.x
 | dGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
-| NVIDIA GeForce RTX 2060 Super        | Win 11 24H2 | 1.4.303 (576.52) | 6377(43.1/16) | 365.5 | 17.85 | 99(89) | 82 |
+| NVIDIA GeForce RTX 2060 Super        | Win 11 24H2 | 1.4.303 (576.52) | 6377(43.1/16) | 365.5 | 18.15 | 99(89) | 82 |
 | NVIDIA GeForce RTX 2060 Super        | Win 10/11 | 1.2.142 (456.71)   | 6359(2.70)    | 364.1 | 18.19 | 99(89) | 81 |
 | NVIDIA GeForce RTX 2060 Super        | Linux  | 1.2.155 (460.73)    | 6383(2.69) | 364.8 | 18.19 | 100(89) | 81 |
 | NVIDIA GeForce GTX 1060 6GB          | Win 10 | 1.2 () | () |  |  | () |  |
