@@ -1,7 +1,7 @@
 Welcome to the Vulkan_sample wiki!
 
 ## Vulkan 1.x
-| GPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+| dGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | NVIDIA GeForce RTX 2060 Super        | Win 10/11 | 1.2.142 (456.71)    | 6359(2.70) | 364.1 | 18.19 | 99(89) | 81 |
 | NVIDIA GeForce RTX 2060 Super        | Linux  | 1.2.155 (460.73)    | 6383(2.69) | 364.8 | 18.19 | 100(89) | 81 |
@@ -9,6 +9,9 @@ Welcome to the Vulkan_sample wiki!
 | NVIDIA GeForce GT 1030               | Win 10 | 1.2.142 (456.71) | 1229(14.0) | 38.33 | 4.176 | 126(105) | 80 |
 | AMD Radeon RX 550 640SP              | Win 11 | 1.2.188 (2.0.198)   | 1498(11.5) | **65.54** | 7.838 | 106(98) | **68** |
 | AMD Radeon RX 550 640SP              | Win 10 | 1.2.133 (2.0.137)   | 1498(11.5) | **62.20** | 7.819 | 106(98) | **65** |
+
+| iGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
+|---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 1.2.184 (0.402.1613)| 268(64.0) | 39.76 | 37.50 | **54** | 78 |
 | Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 1.2.187 (0.402.1730)| 200(86.0) | **23.47** | 22.86 | 99 | **46** |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 11 24H2 | 1.3.215 (0.404.2115)| 420(655) | 17.70 | 16.22 | 95 | **69** |
