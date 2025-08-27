@@ -11,6 +11,7 @@ Welcome to the Vulkan_sample wiki!
 | AMD Radeon RX 550 640SP              | Win 10 | 1.2.133 (2.0.137)   | 1498(11.5) | **62.20** | 7.819 | 106(98) | **65** |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 1.2.184 (0.402.1613)| 268(64.0) | 39.76 | 37.50 | **54** | 78 |
 | Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 1.2.187 (0.402.1730)| 200(86.0) | **23.47** | 22.86 | 99 | **46** |
+| Intel HD Graphics 530 (Skylake Gen9) | Win 11 24H2 | 1.3.215 (0.404.2115)| 420(655) | 17.70 | 16.22 | 95 | **69** |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 11 | 1.2.170 (0.402.1274)| 381(45.1) | 20.83 | 18.69 | 94 | 81 |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2.154 (0.402.743) | 381(45.1) | 21.30 | 19.06 | 94 | 83 |
 | QUALCOMM Adreno 530                  | Android 10 | 1.1.87 (512.384.0) | 124(138.9) | 5.387 | 5.131 |  |  |
