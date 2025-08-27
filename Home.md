@@ -12,6 +12,7 @@ Welcome to the Vulkan_sample wiki!
 
 | iGPU | OS | vk (driver) | fma [GFLOPS] (msec) | VRAM [GB/s] | PCIe [GB/s] | GFLOPS% (boost) | VRAM% |
 |---------|----|--------------|----------------------|-------------|-------------|-----------------|-------|
+| Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 1.3.275 (0.405.1238)| 495(555) | 40.77 | 39.74 | 99 | 80 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 1.2.184 (0.402.1613)| 268(64.0) | 39.76 | 37.50 | **54** | 78 |
 | Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 1.2.187 (0.402.1730)| 200(86.0) | **23.47** | 22.86 | 99 | **46** |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 11 24H2 | 1.3.215 (0.404.2115)| 420(655) | 17.70 | 16.22 | 95 | **69** |
