@@ -21,8 +21,8 @@ Welcome to the Vulkan_sample wiki!
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 24H2 | 1.3.275 (0.405.1238)| 495(555/16) | 41.03 | 40.52 | 99 | 80 |
 | Intel UHD Graphics 730 (Rocket Lake Gen12) | Win 11 | 1.2.184 (0.402.1613)| 268(64.0) | 39.76 | 37.50 | **54** | 78 |
 | Intel UHD Graphics 610 (Comet Lake Gen9.5) | Win 11 | 1.2.187 (0.402.1730)| 200(86.0) | **23.47** | 22.86 | 99 | **46** |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 11 25H2 | 1.3.215 (0.404.2115)| 420(655/16) | 26.28 | 25.21 | 95 | 77 |
-| Intel HD Graphics 530 (Skylake Gen9) | Win 11 24H2 | 1.3.215 (0.404.2115)| 420(655/16) | 19.54 | 19.39 | 95 | 76 |
+| Intel HD Graphics 530 (Skylake Gen9), DDR4 | Win 11 25H2 | 1.3.215 (0.404.2115)| 420(655/16) | 26.28 | 25.21 | 95 | 77 |
+| Intel HD Graphics 530 (Skylake Gen9), DDR3 | Win 11 24H2 | 1.3.215 (0.404.2115)| 420(655/16) | 19.54 | 19.39 | 95 | 76 |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 11 | 1.2.170 (0.402.1274)| 381(45.1) | 20.83 | 18.69 | 94 | 81 |
 | Intel HD Graphics 530 (Skylake Gen9) | Win 10 | 1.2.154 (0.402.743) | 381(45.1) | 21.30 | 19.06 | 94 | 83 |
 | QUALCOMM Adreno 530                  | Android 10 | 1.1.87 (512.384.0) | 124(138.9) | 5.387 | 5.131 |  |  |
